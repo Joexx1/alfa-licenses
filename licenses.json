@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "updated": "2026-12-28T08:35:21Z",
+  "licenses": [
+    {
+      "id": "6610c91ba7982339",
+      "owner": true,
+      "lifetime": true,
+      "expiryDays": 65535,
+      "createdTicks": 639340437211491072,
+      "revoked": false,
+      "revokedTicks": 0,
+      "note": "Owner"
+    }
+  ]
+}
